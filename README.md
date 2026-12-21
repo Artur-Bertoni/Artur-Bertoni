@@ -14,7 +14,7 @@
   <img title="Microsoft SQL Server" src="https://github.com/devicons/devicon/blob/master/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="70" height="70"/>
   <img title="PostgreSQL" src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" width="70" height="70"/>
   <img title="Docker" src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" width="70" height="70"/>
-  <img title="Amazon Web Services (AWS)" src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="70" height="70"/>
+  <img title="Amazon Web Services (AWS)" src="https://github.com/devicons/devicon/blob/v2.15.1/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="70" height="70"/>
   <img title="MySQL" src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" width="70" height="70"/>
 </div>
 
